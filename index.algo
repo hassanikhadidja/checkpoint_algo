@@ -1,0 +1,24 @@
+ALGORITHM checkpoint_algorithm 
+VAR
+    nbC:=0
+    nbM:=1
+    nbV:=0
+BEGIN
+    read(C)
+    WHILE (C<>".") DO
+        nbC:=nbC+1
+
+        IF (C=" ") THEN
+            nbM:=nbM+1
+        END_IF
+
+        IF (C ∈ ["a","e","i","o","u","A","E","I","O","U"]) THEN
+            nbV:=nbV+1
+        END_IF
+
+    END_WHILE
+
+    write ("nombre de caractères est",nbC)
+    write ("nombre de mots est",nbM)
+    write ("nombre de voyelles est",nbV)
+END
